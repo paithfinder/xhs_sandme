@@ -1,0 +1,16 @@
+:root {
+  --bg-base: #f6f2eb;
+  --bg-soft: #fdfaf6;
+  --surface: #fffdf9;
+  --surface-alt: #f4ede3;
+  --primary: #d45c4a;
+  --primary-deep: #b94838;
+  --secondary: #2f6b66;
+  --accent: #c79a4b;
+  --text-main: #1f2937;
+  --text-sub: #5b6472;
+  --line: #e7ddd0;
+  --success: #3f7d58;
+  --warning: #d48b31;
+  --danger: #c54b4b;
+}
